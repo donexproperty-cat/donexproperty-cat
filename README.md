@@ -4,7 +4,7 @@
 
   <!-- Live Typing Animation -->
   <a href="https://donexproperty-cat.github.io">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=10B981&center=true&vCenter=true&width=720&lines=Architecting+Gemini+AI+Sales+Agents;Scaling+Multi-Session+WhatsApp+Automation;Building+Real-Time+React+%26+Node.js+Systems;Strategic+Property+%26+Spatial+Planning" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=10B981&center=true&vCenter=true&width=740&lines=Architecting+Gemini+AI+Sales+Agents;Scaling+Multi-Session+WhatsApp+Automation;Building+Real-Time+React+%26+Node.js+Systems;Strategic+Property+%26+Spatial+Planning" alt="Typing SVG" />
   </a>
 
   <br><br>
@@ -32,6 +32,21 @@
 <!-- Custom Animated Live Status Card -->
 <div align="center">
   <img src="https://raw.githubusercontent.com/donexproperty-cat/donexproperty-cat/main/assets/live-status.svg" alt="Live System Status" width="100%" />
+</div>
+
+<br>
+
+<!-- Custom Animated Architecture Data-Flow Diagram -->
+<div align="center">
+  <img src="https://raw.githubusercontent.com/donexproperty-cat/donexproperty-cat/main/assets/architecture-live.svg" alt="Autonomous System Pipeline" width="100%" />
+</div>
+
+<br>
+
+### `🐍 LIVE CONTRIBUTION SNAKE`
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/donexproperty-cat/donexproperty-cat/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" width="100%" />
 </div>
 
 <br>
@@ -75,8 +90,9 @@
 
 <br>
 
-### `🛠️ TECH STACK & CLOUD INFRASTRUCTURE`
-
+<details>
+<summary><b>⚙️ Click to Expand: Tech Stack, Cloud Infrastructure &amp; Engineering Matrix</b></summary>
+<br>
 <div align="center">
   <p>
     <img src="https://img.shields.io/badge/Google_Gemini-0b0f19?style=for-the-badge&logo=googlegemini&logoColor=8E75B2" alt="Gemini" />
@@ -96,6 +112,7 @@
     <img src="https://img.shields.io/badge/PM2-0b0f19?style=for-the-badge&logo=pm2&logoColor=2B037A" alt="PM2" />
   </p>
 </div>
+</details>
 
 <br>
 
